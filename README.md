@@ -119,3 +119,9 @@ python megastack.py --base=20 --save        # blend of every scored file (submis
 python make_final.py                        # final submission (31), needs files 01-30 scored
 jupyter lab ../notebooks/unsupervised_nilm.ipynb
 ```
+
+## Author
+
+**Alejandro López Bermejo** — individual entry in the Kaggle competition of DTU course 46765
+*Machine Learning for Energy Systems* (autumn 2026), MSc Sustainable Energy Systems.
+[LinkedIn](https://www.linkedin.com/in/alejandrolopezbermejo)
